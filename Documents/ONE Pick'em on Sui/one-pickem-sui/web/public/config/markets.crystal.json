@@ -1,0 +1,28 @@
+[
+  {
+    "event_id": 1,
+    "question": "How many finishes will there be?",
+    "options": ["0-1", "2-3", "4-5", "6+"]
+  },
+  {
+    "event_id": 1,
+    "question": "Will there be a knockout in the first round?",
+    "options": ["Yes", "No"]
+  },
+  {
+    "event_id": 1,
+    "question": "What will be the average fight duration across the whole card?",
+    "options": ["< 7 minutes", "7–10 minutes", "10–13 minutes", "> 13 minutes"]
+  },
+  {
+    "event_id": 1,
+    "question": "How many fights will go the distance (reach a decision)?",
+    "options": ["0–2 fights", "3–4 fights", "5–6 fights", "7 or more fights"]
+  },
+  {
+    "event_id": 1,
+    "question": "Which corner will win more fights overall on this card?",
+    "options": ["Red corner wins more", "Blue corner wins more", "Same number of wins"]
+  }
+]
+

@@ -1,0 +1,121 @@
+[
+  {
+    "fighter1": "Superbon",
+    "fighter2": "Masaaki Noiri",
+    "event_id": 1,
+    "description": "Featherweight Kickboxing World Championship Unification",
+    "object_id": "0x2278fa07247124c3633f8ea76da599143f15e3ee29de107d181dcfacf586198e"
+  },
+  {
+    "fighter1": "Yuya Wakamatsu",
+    "fighter2": "Joshua Pacio",
+    "event_id": 1,
+    "description": "Flyweight MMA World Championship",
+    "object_id": "0x6a2f46a9d7084e82dbbdf3db0e3650bdb99ed204daec714ea2a02b5d6a25c6c8"
+  },
+  {
+    "fighter1": "Nadaka",
+    "fighter2": "Numsurin Chor Ketwina",
+    "event_id": 1,
+    "description": "Atomweight Muay Thai World Championship",
+    "object_id": "0x58fad1f074184d045a4623657faf49da285f09de3f32befa62ff266bb368d935"
+  },
+  {
+    "fighter1": "Rodtang Jitmuangnon",
+    "fighter2": "Nong-O Hama",
+    "event_id": 1,
+    "description": "Flyweight Muay Thai World Championship",
+    "object_id": "0xc08556800522535c3dbeba540e1c2dd1bc5cb5003cb762eff15eb835c6683088"
+  },
+  {
+    "fighter1": "Christian Lee",
+    "fighter2": "Alibeg Rasulov",
+    "event_id": 1,
+    "description": "Lightweight MMA World Championship",
+    "object_id": "0x36a03af95b9c1b63c8339b35242674ee3348be48763a65a0d4c35d338b04ea43"
+  },
+  {
+    "fighter1": "Takeru Segawa",
+    "fighter2": "Denis Puric",
+    "event_id": 1,
+    "description": "Flyweight Kickboxing",
+    "object_id": "0x771fc038f1db8e67652a8e957506ff75508529c7733e88c0185a3f1dcd25a520"
+  },
+  {
+    "fighter1": "Marat Grigorian",
+    "fighter2": "Rukiya Anpo",
+    "event_id": 1,
+    "description": "Featherweight Kickboxing",
+    "object_id": "0xe5b52f692215215284342694413ba706fc16f707e80a59c8070d61da66521ba4"
+  },
+  {
+    "fighter1": "Superlek Kiatmoo9",
+    "fighter2": "Yuki Yoza",
+    "event_id": 1,
+    "description": "Bantamweight Kickboxing",
+    "object_id": "0xe4884b25a0fb95757d06e5088e1193b7609e7a060eee505d695df9d370700847"
+  },
+  {
+    "fighter1": "Nabil Anane",
+    "fighter2": "Hiromi Wajima",
+    "event_id": 1,
+    "description": "Featherweight Kickboxing",
+    "object_id": "0x26314d6d79f2133695b3779da7fb940c7c74fb792c51bad44fc5b7a60090e1fa"
+  },
+  {
+    "fighter1": "Stamp Fairtex",
+    "fighter2": "Kana Morimoto",
+    "event_id": 1,
+    "description": "Atomweight Kickboxing",
+    "object_id": "0x48e6bf80a73e293d01ca012974d9ad911478505047472b184882772951852047"
+  },
+  {
+    "fighter1": "Shozo Isojima",
+    "fighter2": "Tye Ruotolo",
+    "event_id": 1,
+    "description": "Lightweight MMA",
+    "object_id": "0x70d915a5971cac7c503aca5fef61c36d5c8fa74181cd000f41cb223e16d29565"
+  },
+  {
+    "fighter1": "Giancarlo Bodoni",
+    "fighter2": "Rafael Lovato Jr.",
+    "event_id": 1,
+    "description": "Middleweight Submission Grappling",
+    "object_id": "0xd658f46f5eeedab89d962d5c065df9559d7436933454058d9968c2af9c80b254"
+  },
+  {
+    "fighter1": "Jake Peacock",
+    "fighter2": "Suakim Sor Jor Tongprajin",
+    "event_id": 1,
+    "description": "Bantamweight Muay Thai",
+    "object_id": "0x303188b8f21608148ef0848c58007fecd57fa08474a3574631071c4e9285ceae"
+  },
+  {
+    "fighter1": "Ryugo Takeuchi",
+    "fighter2": "Shamil Erdogan",
+    "event_id": 1,
+    "description": "Heavyweight MMA",
+    "object_id": "0x21d5689e42eb9e9a801cde7a2d25dcb855ca4d2fd6ca4fd7177de48a9b1b01cc"
+  },
+  {
+    "fighter1": "Shinya Aoki",
+    "fighter2": "Hiroyuki Tetsuka",
+    "event_id": 1,
+    "description": "Lightweight MMA",
+    "object_id": "0x988cd1d389714add5623146c587ec022e776cc7b6512ce8f3751842c54c55efc"
+  },
+  {
+    "fighter1": "Chihiro Sawada",
+    "fighter2": "Itsuki Hirata",
+    "event_id": 1,
+    "description": "Atomweight MMA",
+    "object_id": "0xda2284228bc5d3c0d088ef22c7b350cf8ea602099c9782a446e452a3bef20ceb"
+  },
+  {
+    "fighter1": "Wei Rui",
+    "fighter2": "Hiroki Akimoto",
+    "event_id": 1,
+    "description": "Bantamweight Kickboxing",
+    "object_id": "0x570962f4a2b341eb6c32c9958e6a11b0a963d8db9283b015838d1ce896ed7706"
+  }
+]

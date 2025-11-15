@@ -1,0 +1,104 @@
+[
+  {
+    "fighter1": "Superbon",
+    "fighter2": "Masaaki Noiri",
+    "event_id": 1,
+    "description": "Featherweight Kickboxing World Championship Unification"
+  },
+  {
+    "fighter1": "Yuya Wakamatsu",
+    "fighter2": "Joshua Pacio",
+    "event_id": 1,
+    "description": "Flyweight MMA World Championship"
+  },
+  {
+    "fighter1": "Nadaka",
+    "fighter2": "Numsurin Chor Ketwina",
+    "event_id": 1,
+    "description": "Atomweight Muay Thai World Championship"
+  },
+  {
+    "fighter1": "Rodtang Jitmuangnon",
+    "fighter2": "Nong-O Hama",
+    "event_id": 1,
+    "description": "Flyweight Muay Thai World Championship"
+  },
+  {
+    "fighter1": "Christian Lee",
+    "fighter2": "Alibeg Rasulov",
+    "event_id": 1,
+    "description": "Lightweight MMA World Championship"
+  },
+  {
+    "fighter1": "Takeru Segawa",
+    "fighter2": "Denis Puric",
+    "event_id": 1,
+    "description": "Flyweight Kickboxing"
+  },
+  {
+    "fighter1": "Marat Grigorian",
+    "fighter2": "Rukiya Anpo",
+    "event_id": 1,
+    "description": "Featherweight Kickboxing"
+  },
+  {
+    "fighter1": "Superlek Kiatmoo9",
+    "fighter2": "Yuki Yoza",
+    "event_id": 1,
+    "description": "Bantamweight Kickboxing"
+  },
+  {
+    "fighter1": "Nabil Anane",
+    "fighter2": "Hiromi Wajima",
+    "event_id": 1,
+    "description": "Featherweight Kickboxing"
+  },
+  {
+    "fighter1": "Stamp Fairtex",
+    "fighter2": "Kana Morimoto",
+    "event_id": 1,
+    "description": "Atomweight Kickboxing"
+  },
+  {
+    "fighter1": "Shozo Isojima",
+    "fighter2": "Tye Ruotolo",
+    "event_id": 1,
+    "description": "Lightweight MMA"
+  },
+  {
+    "fighter1": "Giancarlo Bodoni",
+    "fighter2": "Rafael Lovato Jr.",
+    "event_id": 1,
+    "description": "Middleweight Submission Grappling"
+  },
+  {
+    "fighter1": "Jake Peacock",
+    "fighter2": "Suakim Sor Jor Tongprajin",
+    "event_id": 1,
+    "description": "Bantamweight Muay Thai"
+  },
+  {
+    "fighter1": "Ryugo Takeuchi",
+    "fighter2": "Shamil Erdogan",
+    "event_id": 1,
+    "description": "Heavyweight MMA"
+  },
+  {
+    "fighter1": "Shinya Aoki",
+    "fighter2": "Hiroyuki Tetsuka",
+    "event_id": 1,
+    "description": "Lightweight MMA"
+  },
+  {
+    "fighter1": "Chihiro Sawada",
+    "fighter2": "Itsuki Hirata",
+    "event_id": 1,
+    "description": "Atomweight MMA"
+  },
+  {
+    "fighter1": "Wei Rui",
+    "fighter2": "Hiroki Akimoto",
+    "event_id": 1,
+    "description": "Bantamweight Kickboxing"
+  }
+]

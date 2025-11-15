@@ -1,0 +1,370 @@
+/**
+ * Uniswap-style Wallet Modal Styles
+ * 
+ * Beautiful, modern wallet connection UI inspired by Uniswap
+ */
+
+/* Modal Overlay */
+.uniswap-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(4px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  animation: fadeIn 0.2s ease-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* Modal Content */
+.uniswap-modal-content {
+  background: #ffffff;
+  border-radius: 20px;
+  width: 90%;
+  max-width: 420px;
+  max-height: 90vh;
+  overflow: hidden;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+  animation: slideUp 0.3s ease-out;
+  display: flex;
+  flex-direction: column;
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* Modal Header */
+.uniswap-modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 24px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.uniswap-modal-title {
+  font-size: 20px;
+  font-weight: 600;
+  color: #111827;
+  margin: 0;
+}
+
+.uniswap-modal-close {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+  color: #6b7280;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  transition: all 0.2s;
+}
+
+.uniswap-modal-close:hover {
+  background: #f3f4f6;
+  color: #111827;
+}
+
+/* Modal Body */
+.uniswap-modal-body {
+  padding: 24px;
+  overflow-y: auto;
+  flex: 1;
+}
+
+.uniswap-modal-description {
+  color: #6b7280;
+  font-size: 14px;
+  line-height: 1.5;
+  margin: 0 0 20px 0;
+}
+
+/* Error Message */
+.uniswap-error-message {
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  color: #dc2626;
+  padding: 12px 16px;
+  border-radius: 8px;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+/* Wallet List */
+.uniswap-wallet-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.uniswap-wallet-option {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.2s;
+  text-align: left;
+  width: 100%;
+  position: relative;
+}
+
+.uniswap-wallet-option:hover:not(:disabled) {
+  border-color: #3b82f6;
+  background: #f8fafc;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.uniswap-wallet-option:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.uniswap-wallet-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  overflow: hidden;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f3f4f6;
+}
+
+.uniswap-wallet-icon img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.uniswap-wallet-icon-placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  font-weight: 600;
+  font-size: 18px;
+}
+
+.uniswap-wallet-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.uniswap-wallet-name {
+  font-size: 16px;
+  font-weight: 500;
+  color: #111827;
+}
+
+.uniswap-wallet-badge {
+  font-size: 12px;
+  color: #10b981;
+  font-weight: 500;
+}
+
+.uniswap-wallet-loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.uniswap-spinner {
+  width: 20px;
+  height: 20px;
+  border: 2px solid #e5e7eb;
+  border-top-color: #3b82f6;
+  border-radius: 50%;
+  animation: spin 0.6s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* No Wallets */
+.uniswap-no-wallets {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.uniswap-no-wallets p {
+  color: #6b7280;
+  margin: 8px 0;
+}
+
+.uniswap-install-hint {
+  font-size: 14px;
+  color: #9ca3af;
+}
+
+.uniswap-install-link {
+  display: inline-block;
+  margin-top: 16px;
+  color: #3b82f6;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.uniswap-install-link:hover {
+  color: #2563eb;
+  text-decoration: underline;
+}
+
+/* Account View */
+.uniswap-account-view {
+  padding: 24px;
+}
+
+.uniswap-account-info {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.uniswap-account-address {
+  font-size: 24px;
+  font-weight: 600;
+  color: #111827;
+  font-family: 'Courier New', monospace;
+  margin-bottom: 8px;
+}
+
+.uniswap-account-label {
+  font-size: 14px;
+  color: #10b981;
+  font-weight: 500;
+}
+
+.uniswap-disconnect-btn {
+  width: 100%;
+  padding: 12px 24px;
+  background: #ef4444;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.uniswap-disconnect-btn:hover {
+  background: #dc2626;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 6px -1px rgba(239, 68, 68, 0.3);
+}
+
+/* Modal Footer */
+.uniswap-modal-footer {
+  padding: 16px 24px;
+  border-top: 1px solid #e5e7eb;
+  text-align: center;
+}
+
+.uniswap-footer-text {
+  font-size: 12px;
+  color: #6b7280;
+  margin: 0;
+}
+
+.uniswap-footer-link {
+  color: #3b82f6;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.uniswap-footer-link:hover {
+  text-decoration: underline;
+}
+
+/* Dark mode support */
+@media (prefers-color-scheme: dark) {
+  .uniswap-modal-content {
+    background: #1f2937;
+    color: #f9fafb;
+  }
+
+  .uniswap-modal-title {
+    color: #f9fafb;
+  }
+
+  .uniswap-modal-close {
+    color: #9ca3af;
+  }
+
+  .uniswap-modal-close:hover {
+    background: #374151;
+    color: #f9fafb;
+  }
+
+  .uniswap-modal-header {
+    border-bottom-color: #374151;
+  }
+
+  .uniswap-modal-description {
+    color: #9ca3af;
+  }
+
+  .uniswap-wallet-option {
+    background: #111827;
+    border-color: #374151;
+  }
+
+  .uniswap-wallet-option:hover:not(:disabled) {
+    background: #1f2937;
+    border-color: #3b82f6;
+  }
+
+  .uniswap-wallet-name {
+    color: #f9fafb;
+  }
+
+  .uniswap-wallet-icon {
+    background: #374151;
+  }
+
+  .uniswap-account-address {
+    color: #f9fafb;
+  }
+
+  .uniswap-modal-footer {
+    border-top-color: #374151;
+  }
+}
+

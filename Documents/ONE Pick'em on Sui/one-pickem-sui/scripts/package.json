@@ -1,0 +1,41 @@
+{
+  "name": "one-pickem-scripts",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx",
+    "init": "tsx src/init/runInit.ts",
+    "create:winner": "tsx src/init/createWinnerMarkets.ts",
+    "create:crystal": "tsx src/init/createCrystalMarkets.ts",
+    "convert:markets": "tsx src/init/convertMarketsToShared.ts",
+    "recreate:markets": "tsx src/init/recreateMarketsAsShared.ts",
+    "resolve": "tsx src/resolve/resolveMarkets.ts",
+    "score": "tsx src/scoring/scorePicks.ts",
+    "test": "npm run test:all",
+    "test:config": "tsx src/__tests__/marketConfig.test.ts",
+    "test:tx": "tsx src/__tests__/transactionBuilding.test.ts",
+    "test:scoring": "tsx src/__tests__/scoringPolicy.test.ts",
+    "test:integration": "tsx src/__tests__/integration.test.ts",
+    "test:config-unit": "tsx src/__tests__/config.test.ts",
+    "test:convert": "tsx src/__tests__/convertMarketsToShared.test.ts",
+    "test:all": "npm run test:config && npm run test:tx && npm run test:scoring && npm run test:integration && npm run test:config-unit && npm run test:convert",
+    "test:nft-mint": "tsx src/test-nft-mint.ts",
+    "test:nft-integration": "tsx src/test-nft-integration.ts",
+    "test:performance": "tsx src/__tests__/performance.test.ts",
+    "generate:nft-images": "tsx src/generate-nft-images.ts",
+    "upload:ipfs": "tsx src/ipfs-upload.ts",
+    "upload:passport-image": "tsx src/upload-passport-image.ts",
+    "verify:testnet": "tsx src/testnet-verification.ts"
+  },
+  "dependencies": {
+    "@mysten/sui.js": "^0.50.0",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0",
+    "tsx": "^4.0.0"
+  }
+}
+
